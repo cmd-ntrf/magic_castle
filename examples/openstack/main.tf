@@ -20,6 +20,7 @@ module "openstack" {
     mgmt  = { type = "p4-6gb", tags = ["puppet", "mgmt", "nfs"], count = 1 }
     login = { type = "p2-3gb", tags = ["login", "public", "proxy"], count = 1 }
     node  = { type = "p2-3gb", tags = ["node"], count = 1 }
+    pool  = { type = "p2-3gb", tags = ["node", "pool"], count = 5 }
   }
 
   # var.pool is managed by Slurm through Terraform REST API.
